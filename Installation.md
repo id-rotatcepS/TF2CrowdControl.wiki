@@ -16,12 +16,13 @@ First you need to configure your **TF2 path**
 *  "Installed Files" > "Browse..." to see the right place - copy that folder path to this configuration
 * ![image](https://github.com/user-attachments/assets/8f330834-b0e2-4d77-92e1-7636e119d01e)
 
-
-
-### Launch TF2
-**Most Important** you have to manually configure your TF2 
+**_Most Important_** you have to manually change your TF2 launch options
 * ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
-* and add `-usercon` to your Launch Options.
+* and **add `-usercon` to your Launch Options**.
 
-The rest of the configuration (RCON password and port) is performed in the autoexec.cfg file as well as additions to the 9 class-specific config files by clicking the "Install" button.
+**Finally...**
+
+The rest of the configuration (RCON password and port) is performed in the autoexec.cfg file as well as additions to the 9 class-specific config files 
+
+by **clicking the "Install" button**.
 
