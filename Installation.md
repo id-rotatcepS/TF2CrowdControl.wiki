@@ -1,0 +1,27 @@
+# To Install...
+### Setup
+[Download](https://github.com/id-rotatcepS/TF2CrowdControl/releases) and run setup.exe
+![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/9c330ec0-f0f4-46b6-862e-e2e2f4269f44)
+
+It's not signed yet, so Windows will require you to click "more info" to run it.
+
+![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/dcc1387c-3b4a-4861-8884-a6bad89eb8b6)
+![image](https://github.com/id-rotatcepS/TF2Spectator/assets/66532903/d22c3a22-ca2f-40d2-bde3-ad00fedbd72a)
+
+
+### Configure TF2
+First you need to configure your **TF2 path**
+* check the Team Fortress 2 ⚙ > "properties"
+* ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
+*  "Installed Files" > "Browse..." to see the right place - copy that folder path to this configuration
+* ![image](https://github.com/user-attachments/assets/8f330834-b0e2-4d77-92e1-7636e119d01e)
+
+
+
+### Launch TF2
+**Most Important** you have to manually configure your TF2 
+* ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
+* and add `-usercon` to your Launch Options.
+
+The rest of the configuration (RCON password and port) is performed in the autoexec.cfg file as well as additions to the 9 class-specific config files by clicking the "Install" button.
+
