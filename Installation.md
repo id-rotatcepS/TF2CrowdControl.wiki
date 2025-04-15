@@ -10,7 +10,7 @@ It's not signed yet, so Windows will require you to click "more info" to run it.
 
 
 ### Configure TF2
-First you need to configure your **TF2 path**
+1️⃣First you need to configure your **TF2 path**
 * check the Team Fortress 2 ⚙ > "Properties..."
 * ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
 *  "Installed Files" > "Browse..." to see the right place
@@ -18,13 +18,13 @@ First you need to configure your **TF2 path**
 * copy that folder path to this configuration
 ![image](https://github.com/user-attachments/assets/b2818cdb-94dc-4c7c-a237-52c187c6fe02)
 
-**_Most Important_** you have to manually change your TF2 launch options
+2️⃣**_Most Important_** you have to manually change your TF2 launch options
 * ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
 * and **add `-usercon` to your Launch Options**.
 ![image](https://github.com/user-attachments/assets/0b03a6a8-3f61-4560-ac6b-b798e0d98855)
 
 
-**Finally...**
+3️⃣**Finally...**
 
 **Click the "Install Configs" button** ![image](https://github.com/user-attachments/assets/33efc421-d64e-49f0-ad50-92c7ea41ebc1)
 This sets up the rest of the configuration (RCON password and port) via your autoexec.cfg and makes additions to the 9 class-specific config files. 
