@@ -11,14 +11,18 @@ It's not signed yet, so Windows will require you to click "more info" to run it.
 
 ### Configure TF2
 First you need to configure your **TF2 path**
-* check the Team Fortress 2 ⚙ > "properties"
+* check the Team Fortress 2 ⚙ > "Properties..."
 * ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
-*  "Installed Files" > "Browse..." to see the right place - copy that folder path to this configuration
-* ![image](https://github.com/user-attachments/assets/b2818cdb-94dc-4c7c-a237-52c187c6fe02)
+*  "Installed Files" > "Browse..." to see the right place
+![image](https://github.com/user-attachments/assets/25d21eac-1c5f-4705-a083-880dc9600e80)
+* copy that folder path to this configuration
+![image](https://github.com/user-attachments/assets/b2818cdb-94dc-4c7c-a237-52c187c6fe02)
 
 **_Most Important_** you have to manually change your TF2 launch options
 * ![image](https://github.com/user-attachments/assets/02c4303d-fc86-4f4d-8717-dc2ec9b07625)
 * and **add `-usercon` to your Launch Options**.
+![image](https://github.com/user-attachments/assets/0b03a6a8-3f61-4560-ac6b-b798e0d98855)
+
 
 **Finally...**
 
